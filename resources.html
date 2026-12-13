@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources — ClearSkin</title>
+  <meta name="description" content="Downloadable skincare guides, searchable Ingredient Library, Acne Glossary (A-Z), and credible medical references including AAD, NHS, and MedlinePlus.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-clearskin.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="resources" data-title="Resources">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="app-sidebar"></aside>
+    <div class="main-wrapper">
+      <header class="topbar" id="app-topbar"></header>
+
+      <main class="page-content" id="main-content">
+        <nav class="breadcrumbs" id="app-breadcrumbs" aria-label="Breadcrumb"></nav>
+
+        <section class="page-hero">
+          <div>
+            <span class="eyebrow-pill pill-sage">Study &amp; Reference Pack</span>
+            <h1>Resources, Glossary &amp; References</h1>
+            <p>Download printable awareness guides, search our Ingredient Library, look up dermatological terms in the A–Z Glossary, and explore primary medical sources.</p>
+            <div class="section-pills" style="margin-bottom:0;margin-top:16px;">
+              <a class="section-pill-link" href="#downloads">Downloadable Guides</a>
+              <a class="section-pill-link" href="#ingredient-library">Ingredient Library</a>
+              <a class="section-pill-link" href="#glossary">Acne Glossary (A–Z)</a>
+              <a class="section-pill-link" href="#references">Medical References</a>
+            </div>
+          </div>
+          <div class="page-hero-media">
+            <img src="assets/images/resources-library.svg" alt="Stacked medical guidelines and downloadable study guides illustration">
+          </div>
+        </section>
+
+        <!-- Downloadable Guides -->
+        <section class="section-block" id="downloads">
+          <h2>1. Downloadable &amp; Printable Guides</h2>
+          <p>Save these quick-reference guides for personal study, classroom awareness, or dermatologist visit preparation.</p>
+          <div class="grid-3">
+            <article class="card">
+              <span class="tag pill-sage">Reference Sheet</span>
+              <h3 style="margin-top:10px;">Daily Skincare Routine Guide</h3>
+              <p>Step-by-step AM &amp; PM framework plus barrier-friendly Do's and Don'ts.</p>
+              <button type="button" class="btn btn-primary btn-sm" data-download-guide="routine-guide">Download Guide (.txt)</button>
+            </article>
+
+            <article class="card">
+              <span class="tag">Awareness Poster</span>
+              <h3 style="margin-top:10px;">Myths vs. Facts Summary</h3>
+              <p>Key myth-busting facts ready to share in student wellness or community workshops.</p>
+              <button type="button" class="btn btn-primary btn-sm" data-download-guide="myths-poster">Download Summary (.txt)</button>
+            </article>
+
+            <article class="card">
+              <span class="tag" style="background:var(--state-neutral-bg);color:var(--state-neutral-text);">Clinic Prep</span>
+              <h3 style="margin-top:10px;">Dermatologist Visit Checklist</h3>
+              <p>Questions and history notes to bring along to your first dermatology appointment.</p>
+              <button type="button" class="btn btn-primary btn-sm" data-download-guide="derm-prep">Download Checklist (.txt)</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- Ingredient Library -->
+        <section class="section-block" id="ingredient-library">
+          <div class="section-header">
+            <div>
+              <h2>2. Searchable Ingredient Library</h2>
+              <p>Filter common acne-care and barrier-support ingredients by name or role.</p>
+            </div>
+            <input type="search" id="ingredientFilterInput" class="form-control" style="max-width:300px;" placeholder="Filter ingredients (e.g., salicylic, niacinamide)..." aria-label="Filter ingredient library">
+          </div>
+          <div class="grid-3" id="ingredientLibraryGrid"></div>
+        </section>
+
+        <!-- Glossary -->
+        <section class="section-block" id="glossary">
+          <div class="section-header">
+            <div>
+              <h2>3. Acne Glossary (A–Z)</h2>
+              <p>Clear definitions of common dermatology terms you may encounter on labels or clinical websites.</p>
+            </div>
+            <input type="search" id="glossaryFilterInput" class="form-control" style="max-width:300px;" placeholder="Search glossary terms (e.g., comedone, sebum)..." aria-label="Filter acne glossary">
+          </div>
+          <div class="grid-2" id="glossaryList"></div>
+        </section>
+
+        <!-- Credible Medical References -->
+        <section class="section-block" id="references">
+          <h2>4. Credible Medical References</h2>
+          <div class="card">
+            <p>All educational summaries on ClearSkin are cross-checked against established, publicly accessible dermatological and national health authorities:</p>
+            <ul>
+              <li><strong>American Academy of Dermatology (AAD):</strong> <a href="https://www.aad.org/public/diseases/acne" target="_blank" rel="noopener noreferrer">Acne Resource Center &amp; Clinical Guidelines ↗</a></li>
+              <li><strong>UK National Health Service (NHS):</strong> <a href="https://www.nhs.uk/conditions/acne/" target="_blank" rel="noopener noreferrer">Acne — Causes, Symptoms &amp; Care Overview ↗</a></li>
+              <li><strong>NIH MedlinePlus (U.S. National Library of Medicine):</strong> <a href="https://medlineplus.gov/acne.html" target="_blank" rel="noopener noreferrer">Acne Health Topic Summary ↗</a></li>
+              <li><strong>NIAMS (National Institute of Arthritis and Musculoskeletal and Skin Diseases):</strong> <a href="https://www.niams.nih.gov/health-topics/acne" target="_blank" rel="noopener noreferrer">Acne Overview &amp; Research ↗</a></li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="app-footer"></footer>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/interactive.js"></script>
+</body>
+</html>

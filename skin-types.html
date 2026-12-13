@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skin Types &amp; Conditions — ClearSkin</title>
+  <meta name="description" content="Understand oily, dry, combination, sensitive, and acne-prone skin types, plus the difference between active acne, post-acne marks, and acne scars.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-clearskin.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="skin-types" data-title="Skin Types &amp; Conditions">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="app-sidebar"></aside>
+    <div class="main-wrapper">
+      <header class="topbar" id="app-topbar"></header>
+
+      <main class="page-content" id="main-content">
+        <nav class="breadcrumbs" id="app-breadcrumbs" aria-label="Breadcrumb"></nav>
+
+        <section class="page-hero">
+          <div>
+            <span class="eyebrow-pill">Know Your Skin</span>
+            <h1>Skin Types &amp; Post-Acne Conditions</h1>
+            <p>Anyone can experience breakouts—whether your skin is oily, dry, combination, or sensitive. Understanding your skin's barrier needs and telling marks apart from scars helps you choose kinder habits.</p>
+            <div class="section-pills" style="margin-bottom:0;margin-top:16px;">
+              <a class="section-pill-link" href="#five-skin-types">5 Skin Types</a>
+              <a class="section-pill-link" href="#identify-skin">Self-Check Helper</a>
+              <a class="section-pill-link" href="#marks-vs-scars">Acne vs Marks vs Scars</a>
+            </div>
+          </div>
+          <div class="page-hero-media">
+            <img src="assets/images/skin-types-portrait.svg" alt="Illustration comparing oily, dry, combination, and sensitive skin characteristics">
+          </div>
+        </section>
+
+        <!-- 5 Skin Types -->
+        <section class="section-block" id="five-skin-types">
+          <h2>The 5 Skin Profiles</h2>
+          <div class="grid-3">
+            <article class="card">
+              <span class="tag" style="background:var(--state-info-bg);color:var(--state-info-text);">Oily</span>
+              <h3 style="margin-top:10px;">Oily Skin</h3>
+              <p>Produces higher amounts of sebum across the forehead, nose, cheeks, and chin, often leading to visible shine and enlarged pores. Still needs lightweight, oil-free hydration.</p>
+            </article>
+            <article class="card">
+              <span class="tag" style="background:var(--state-neutral-bg);color:var(--state-neutral-text);">Dry</span>
+              <h3 style="margin-top:10px;">Dry Skin</h3>
+              <p>Produces less natural oil and may feel tight, rough, or flaky—especially after cleansing. Can still get acne if dead skin cells build up or harsh cleansers damage the barrier.</p>
+            </article>
+            <article class="card">
+              <span class="tag">Combination</span>
+              <h3 style="margin-top:10px;">Combination Skin</h3>
+              <p>Very common: an oilier T-zone (forehead, nose, chin) paired with normal or dry cheeks. Responds well to gentle universal cleansers and targeted moisturizer layering.</p>
+            </article>
+            <article class="card">
+              <span class="tag" style="background:var(--state-alert-bg);color:var(--state-alert-text);">Sensitive</span>
+              <h3 style="margin-top:10px;">Sensitive Skin</h3>
+              <p>Reacts easily with stinging, burning, redness, or flushing when exposed to fragrance, alcohols, or strong acids. Fragrance-free formulas and patch testing are key.</p>
+            </article>
+            <article class="card" style="grid-column:span 2;">
+              <span class="tag pill-sage">Acne-Prone Tendency</span>
+              <h3 style="margin-top:10px;">Acne-Prone Skin (Can Overlap Any Type!)</h3>
+              <p>Being "acne-prone" isn't strictly separate from oily or dry skin—you can have <strong>dry, sensitive, acne-prone skin</strong>. That is why harsh, alcohol-heavy acne products often backfire by stripping moisture while failing to calm inflammation.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Interactive Skin Type Educational Self-Check -->
+        <section class="section-block" id="identify-skin">
+          <h2>Quick Educational Skin-Type Self-Check</h2>
+          <div class="quiz-box">
+            <form id="skinTypeForm">
+              <div class="grid-3">
+                <div class="form-group">
+                  <label class="form-label">1. How does bare skin feel 1 hour after gentle washing?</label>
+                  <label style="display:block;margin-bottom:6px;"><input type="radio" name="feel" value="tight"> Tight, dry, or flaky</label>
+                  <label style="display:block;margin-bottom:6px;"><input type="radio" name="feel" value="balanced"> Comfortable in some areas, shiny on T-zone</label>
+                  <label style="display:block;"><input type="radio" name="feel" value="greasy"> Shiny or oily across most areas</label>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">2. Where do you notice visible shine?</label>
+                  <label style="display:block;margin-bottom:6px;"><input type="radio" name="tzone" value="matte"> Rarely anywhere</label>
+                  <label style="display:block;margin-bottom:6px;"><input type="radio" name="tzone" value="tzone"> Mostly forehead, nose &amp; chin</label>
+                  <label style="display:block;"><input type="radio" name="tzone" value="allover"> Forehead, nose, chin &amp; cheeks</label>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">3. How does your skin react to new products?</label>
+                  <label style="display:block;margin-bottom:6px;"><input type="radio" name="react" value="rarely"> Rarely stings or turns red</label>
+                  <label style="display:block;margin-bottom:6px;"><input type="radio" name="react" value="sometimes"> Occasional mild dryness</label>
+                  <label style="display:block;"><input type="radio" name="react" value="often"> Stings, flushes, or irritates easily</label>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top:8px;">Show Educational Summary</button>
+            </form>
+            <div id="skinTypeResult" style="margin-top:16px;"></div>
+          </div>
+        </section>
+
+        <!-- Acne vs Acne Marks vs Acne Scars -->
+        <section class="section-block" id="marks-vs-scars">
+          <h2>Acne vs. Acne Marks (PIE/PIH) vs. Acne Scars</h2>
+          <p>Many people mistake flat red or brown spots left after a pimple heals for permanent scars. Telling them apart is empowering:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Condition</th>
+                  <th>What It Looks &amp; Feels Like</th>
+                  <th>Biological Cause</th>
+                  <th>Outlook &amp; Care</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Active Acne</strong></td>
+                  <td>Raised bumps, blackheads, whiteheads, pustules, or tender nodules.</td>
+                  <td>Ongoing follicle blockage, sebum buildup, bacteria, and active inflammation.</td>
+                  <td>Managed with gentle daily routine and, when needed, targeted OTC or medical care.</td>
+                </tr>
+                <tr>
+                  <td><strong>Acne Marks (PIE &amp; PIH)</strong></td>
+                  <td><strong>Completely flat</strong> pink/red marks (PIE) or brown/dark spots (PIH) where a pimple used to be. Smooth to the touch.</td>
+                  <td>Temporary blood-vessel dilation (PIE) or excess melanin response (PIH) after inflammation resolves.</td>
+                  <td><strong>Fades gradually over months.</strong> Daily broad-spectrum SPF 30+ is essential to prevent UV darkening.</td>
+                </tr>
+                <tr>
+                  <td><strong>Acne Scars</strong></td>
+                  <td>Indented ("ice-pick", "boxcar", "rolling") depressions or raised firm bumps (hypertrophic/keloid).</td>
+                  <td>Deep collagen breakdown or excess collagen repair following severe or squeezed inflammatory lesions.</td>
+                  <td>Requires professional dermatology evaluation (e.g., medical peels, microneedling, lasers) if desired.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="margin-top:20px;">
+            <a href="skincare-guide.html" class="btn btn-primary">Next: Build a Daily Skincare Routine →</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="app-footer"></footer>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/interactive.js"></script>
+</body>
+</html>

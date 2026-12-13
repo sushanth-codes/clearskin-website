@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awareness Zone — ClearSkin</title>
+  <meta name="description" content="Interactive Acne Knowledge Quiz with score calculation, Myth-or-Fact challenge, persistent Skincare Habit Checklist, and searchable FAQ accordions.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-clearskin.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="awareness" data-title="Awareness Zone">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="app-sidebar"></aside>
+    <div class="main-wrapper">
+      <header class="topbar" id="app-topbar"></header>
+
+      <main class="page-content" id="main-content">
+        <nav class="breadcrumbs" id="app-breadcrumbs" aria-label="Breadcrumb"></nav>
+
+        <section class="page-hero">
+          <div>
+            <span class="eyebrow-pill">Interactive Learning Hub</span>
+            <h1>Awareness Zone</h1>
+            <p>Reinforce what you've learned! Test your knowledge with our 10-question quiz, challenge common skin myths, track your daily habits, and explore dermatologist-aligned FAQs.</p>
+            <div class="section-pills" style="margin-bottom:0;margin-top:16px;">
+              <a class="section-pill-link" href="#knowledge-quiz">Acne Knowledge Quiz</a>
+              <a class="section-pill-link" href="#myth-challenge">Myth-or-Fact Challenge</a>
+              <a class="section-pill-link" href="#habit-checklist">Skincare Checklist</a>
+              <a class="section-pill-link" href="#faq-section">FAQs</a>
+            </div>
+          </div>
+          <div class="page-hero-media">
+            <img src="assets/images/awareness-quiz.svg" alt="Interactive quiz and skincare checklist illustration">
+          </div>
+        </section>
+
+        <!-- 1. Acne Knowledge Quiz -->
+        <section class="section-block" id="knowledge-quiz">
+          <h2>1. Interactive Acne Knowledge Quiz (10 Questions)</h2>
+          <p>Select an answer to receive immediate clinical explanations and calculate your final skin literacy score.</p>
+          <div class="quiz-box" id="knowledgeQuizApp">
+            <noscript>Please enable JavaScript to take the interactive ClearSkin quiz.</noscript>
+          </div>
+        </section>
+
+        <!-- 2. Myth-or-Fact Rapid Challenge & Habit Checklist -->
+        <section class="section-block">
+          <div class="grid-2">
+            <div id="myth-challenge">
+              <h2>2. Myth-or-Fact Rapid Challenge</h2>
+              <p>Decide quickly whether each popular skin statement is myth or science-backed fact.</p>
+              <div class="quiz-box" id="mythChallengeApp"></div>
+            </div>
+
+            <div id="habit-checklist">
+              <h2>3. Daily Skincare Habit Checklist</h2>
+              <p>Check off gentle AM, PM, and lifestyle habits. Your progress is saved automatically in your browser.</p>
+              <div class="quiz-box" id="habitChecklistApp"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. FAQ Accordions -->
+        <section class="section-block" id="faq-section">
+          <h2>4. Frequently Asked Questions (FAQs)</h2>
+          <p>Click any question below to expand evidence-based answers.</p>
+          <div class="accordion-list" id="faqAccordionList"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="app-footer"></footer>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/interactive.js"></script>
+</body>
+</html>

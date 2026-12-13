@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us &amp; Contact — ClearSkin</title>
+  <meta name="description" content="Learn about ClearSkin's skin health education mission, evidence standards, medical disclaimer, and contact/feedback form.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-clearskin.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="about" data-title="About Us &amp; Contact">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="app-sidebar"></aside>
+    <div class="main-wrapper">
+      <header class="topbar" id="app-topbar"></header>
+
+      <main class="page-content" id="main-content">
+        <nav class="breadcrumbs" id="app-breadcrumbs" aria-label="Breadcrumb"></nav>
+
+        <section class="page-hero">
+          <div>
+            <span class="eyebrow-pill">About ClearSkin</span>
+            <h1>Mission, Standards &amp; Contact</h1>
+            <p>ClearSkin is dedicated to spreading stigma-free, science-grounded acne awareness and practical skin health literacy so everyone can make calm, informed choices.</p>
+          </div>
+          <div class="page-hero-media">
+            <img src="assets/images/about-mission.svg" alt="ClearSkin botanical and face profile emblem">
+          </div>
+        </section>
+
+        <!-- Mission & Editorial Standards -->
+        <section class="section-block">
+          <div class="grid-2">
+            <article class="card">
+              <h2>Our Educational Mission</h2>
+              <p>Acne is often surrounded by myths, social pressure, and confusing product marketing. Our goal is to translate peer-reviewed dermatological knowledge into clear, compassionate, accessible guidance.</p>
+              <ul>
+                <li><strong>Evidence-First:</strong> Grounded in AAD, NHS, MedlinePlus, and NIAMS educational guidelines.</li>
+                <li><strong>Zero Shame:</strong> Skin texture and breakouts are normal biological processes—not moral or hygiene failings.</li>
+                <li><strong>Safety-Minded:</strong> Emphasizes gentle barrier care and timely professional dermatological help.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h2>Medical &amp; Educational Disclaimer</h2>
+              <div class="callout callout-alert" style="margin:8px 0 14px;">
+                <div>
+                  <strong>Not Medical Advice:</strong> ClearSkin is strictly an informational and educational platform. It does not diagnose skin conditions, prescribe medications, or replace an in-person consultation with a qualified physician or dermatologist.
+                </div>
+              </div>
+              <p style="font-size:0.92rem;margin-bottom:0;">If you are experiencing severe, painful, cystic, or scarring acne—or if skin concerns affect your mental well-being—please seek care from a licensed medical professional.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact / Feedback Form -->
+        <section class="section-block">
+          <h2>Contact &amp; Feedback Form</h2>
+          <div class="grid-2" style="align-items:start;">
+            <div class="quiz-box">
+              <form id="contactFeedbackForm">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Your Name</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="e.g., Maya Patel" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Email Address</label>
+                  <input type="email" id="contactEmail" class="form-control" placeholder="maya@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactTopic">Topic</label>
+                  <select id="contactTopic" class="form-control">
+                    <option value="Educational Content Suggestion">Educational Content Suggestion</option>
+                    <option value="Quiz or Resource Feedback">Quiz or Resource Feedback</option>
+                    <option value="School / Community Awareness Use">School / Community Awareness Use</option>
+                    <option value="Accessibility or Bug Report">Accessibility or Bug Report</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactMessage">Message</label>
+                  <textarea id="contactMessage" class="form-control" rows="4" placeholder="Share feedback or suggest a skin health topic you'd like covered..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Feedback</button>
+              </form>
+              <div id="contactFormStatus" style="margin-top:16px;"></div>
+            </div>
+
+            <div class="card">
+              <h3>Quick Links Around ClearSkin</h3>
+              <p>Looking for a specific educational tool?</p>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <a href="understanding-acne.html" class="btn btn-secondary">Understanding Acne &amp; Anatomy</a>
+                <a href="types-of-acne.html" class="btn btn-secondary">Visual Guide to 6 Acne Types</a>
+                <a href="awareness-zone.html#knowledge-quiz" class="btn btn-primary">Take the 10-Question Acne Quiz</a>
+                <a href="resources.html" class="btn btn-sage">Download Guides &amp; View References</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="app-footer"></footer>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/interactive.js"></script>
+</body>
+</html>

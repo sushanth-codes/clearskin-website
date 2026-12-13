@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myths vs Facts — ClearSkin</title>
+  <meta name="description" content="Separate evidence-based dermatology facts from widespread acne myths about hygiene, popping pimples, toothpaste, sun tanning, and diet.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-clearskin.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="myths" data-title="Myths vs Facts">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="app-sidebar"></aside>
+    <div class="main-wrapper">
+      <header class="topbar" id="app-topbar"></header>
+
+      <main class="page-content" id="main-content">
+        <nav class="breadcrumbs" id="app-breadcrumbs" aria-label="Breadcrumb"></nav>
+
+        <section class="page-hero">
+          <div>
+            <span class="eyebrow-pill">Evidence Over Misinformation</span>
+            <h1>Acne Myths vs. Facts</h1>
+            <p>Misinformation can lead to harsh DIY hacks, barrier damage, and unnecessary self-blame. Explore the most common acne myths alongside clear, science-based explanations from the AAD, NHS, and MedlinePlus.</p>
+          </div>
+          <div class="page-hero-media">
+            <img src="assets/images/myths-vs-facts.svg" alt="Visual comparison between acne myths and dermatology facts">
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="section-header">
+            <div>
+              <h2>Filter by Topic</h2>
+              <p>Focus on cleansing, DIY habits, lifestyle, or age &amp; sun myths.</p>
+            </div>
+          </div>
+
+          <div class="filter-bar" data-filter-group="mythsFactsList">
+            <button type="button" class="filter-btn active" data-filter="all">All Myths &amp; Facts</button>
+            <button type="button" class="filter-btn" data-filter="cleansing">Cleansing &amp; Skincare</button>
+            <button type="button" class="filter-btn" data-filter="habits">DIY &amp; Popping</button>
+            <button type="button" class="filter-btn" data-filter="lifestyle">Diet &amp; Sun</button>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:18px;" id="mythsFactsList">
+            <!-- 1 -->
+            <article class="myth-fact-card" data-category="cleansing">
+              <div class="myth-side">
+                <span class="mf-badge myth">✕ Myth</span>
+                <h3>Acne is caused by dirty skin or not washing enough.</h3>
+                <p>Many people believe scrubbing harder or washing 4–5 times a day will scrub pimples away.</p>
+              </div>
+              <div class="fact-side">
+                <span class="mf-badge fact">✓ Fact</span>
+                <h3>Acne starts beneath the surface inside follicles.</h3>
+                <p>NHS and AAD note that blackheads get their dark color from oxidized pigment and oil—not dirt. Washing gently twice daily is ideal; over-washing irritates skin and worsens inflammation.</p>
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="myth-fact-card" data-category="habits">
+              <div class="myth-side">
+                <span class="mf-badge myth">✕ Myth</span>
+                <h3>Popping pimples makes them heal faster.</h3>
+                <p>Squeezing a spot feels satisfying and seems like it clears the bump right away.</p>
+              </div>
+              <div class="fact-side">
+                <span class="mf-badge fact">✓ Fact</span>
+                <h3>Squeezing pushes inflammation deeper.</h3>
+                <p>Popping can rupture the follicle wall under the skin, spreading bacteria, prolonging redness, and dramatically increasing the risk of dark marks (PIH) and indented scars.</p>
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="myth-fact-card" data-category="habits">
+              <div class="myth-side">
+                <span class="mf-badge myth">✕ Myth</span>
+                <h3>Toothpaste, lemon juice, or baking soda are great spot fixes.</h3>
+                <p>Viral social hacks often promote kitchen or bathroom staples as overnight pimple cures.</p>
+              </div>
+              <div class="fact-side">
+                <span class="mf-badge fact">✓ Fact</span>
+                <h3>DIY household hacks can cause chemical burns and peeling.</h3>
+                <p>Toothpaste contains sodium lauryl sulfate, menthol, and abrasives; lemon juice is highly acidic and photosensitizing. Stick to skin-formulated products or hydrocolloid patches.</p>
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="myth-fact-card" data-category="lifestyle">
+              <div class="myth-side">
+                <span class="mf-badge myth">✕ Myth</span>
+                <h3>Sunbathing or tanning beds clear up acne.</h3>
+                <p>A temporary tan can make redness look less noticeable for a few days.</p>
+              </div>
+              <div class="fact-side">
+                <span class="mf-badge fact">✓ Fact</span>
+                <h3>UV damage worsens post-acne marks and skin cancer risk.</h3>
+                <p>According to the AAD, UV rays dry out and inflame skin, trigger rebound oiliness, darken post-inflammatory spots, and raise premature aging and skin cancer risk. Daily SPF 30+ is essential.</p>
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="myth-fact-card" data-category="cleansing">
+              <div class="myth-side">
+                <span class="mf-badge myth">✕ Myth</span>
+                <h3>Oily or acne-prone skin should skip moisturizer.</h3>
+                <p>People fear moisturizer will add grease and trigger more breakouts.</p>
+              </div>
+              <div class="fact-side">
+                <span class="mf-badge fact">✓ Fact</span>
+                <h3>Lightweight non-comedogenic moisturizer supports healing.</h3>
+                <p>Dehydrated, stripped skin becomes inflamed more easily—especially when using actives. Oil-free, non-comedogenic lotions or gels protect the barrier without clogging pores.</p>
+              </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="myth-fact-card" data-category="lifestyle">
+              <div class="myth-side">
+                <span class="mf-badge myth">✕ Myth</span>
+                <h3>Acne only happens to teenagers.</h3>
+                <p>Many expect breakouts to vanish automatically after high school.</p>
+              </div>
+              <div class="fact-side">
+                <span class="mf-badge fact">✓ Fact</span>
+                <h3>Adult acne is very common in people in their 20s, 30s, and 40s+.</h3>
+                <p>Hormonal shifts, stress, genetics, and skincare sensitivity mean adult acne is completely normal—and manageable with patient care or dermatological support.</p>
+              </div>
+            </article>
+          </div>
+
+          <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="awareness-zone.html#myth-challenge" class="btn btn-primary">Play Interactive Myth-or-Fact Challenge →</a>
+            <a href="treatments.html" class="btn btn-secondary">Explore Treatments &amp; Professional Help</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="app-footer"></footer>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/interactive.js"></script>
+</body>
+</html>

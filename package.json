@@ -1,0 +1,9 @@
+{
+  "name": "clearskin-education",
+  "version": "1.0.0",
+  "description": "ClearSkin - Acne Awareness & Skin Health Education multi-page website",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

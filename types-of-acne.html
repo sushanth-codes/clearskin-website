@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Types of Acne — ClearSkin</title>
+  <meta name="description" content="Visual and clinical guide to non-inflammatory comedones (whiteheads, blackheads) and inflammatory acne (papules, pustules, nodules, cysts).">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-clearskin.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="types" data-title="Types of Acne">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="app-sidebar"></aside>
+    <div class="main-wrapper">
+      <header class="topbar" id="app-topbar"></header>
+
+      <main class="page-content" id="main-content">
+        <nav class="breadcrumbs" id="app-breadcrumbs" aria-label="Breadcrumb"></nav>
+
+        <section class="page-hero">
+          <div>
+            <span class="eyebrow-pill">Visual Lesion Guide</span>
+            <h1>Types of Acne</h1>
+            <p>Acne appears in several distinct forms depending on how deeply the follicle is blocked and how much inflammation is present. Recognizing lesion types helps set realistic expectations and tells you when professional care is needed.</p>
+            <div class="section-pills" style="margin-bottom:0;margin-top:16px;">
+              <a class="section-pill-link" href="#non-inflammatory">Non-Inflammatory</a>
+              <a class="section-pill-link" href="#inflammatory">Inflammatory</a>
+              <a class="section-pill-link" href="#severe-acne">Nodules &amp; Cysts</a>
+              <a class="section-pill-link" href="#severity-levels">Severity Levels</a>
+            </div>
+          </div>
+          <div class="page-hero-media">
+            <img src="assets/images/acne-types-grid.svg" alt="Spectrum diagram of 6 acne lesion depths from surface comedones to deep cysts">
+          </div>
+        </section>
+
+        <!-- Interactive Filter -->
+        <section class="section-block">
+          <div class="section-header">
+            <div>
+              <h2>Filter Visual Gallery by Category</h2>
+              <p>Click a filter below to inspect non-inflammatory, mild inflammatory, or severe deep lesions.</p>
+            </div>
+          </div>
+          <div class="filter-bar" data-filter-group="acneTypesGrid">
+            <button type="button" class="filter-btn active" data-filter="all">All 6 Types</button>
+            <button type="button" class="filter-btn" data-filter="non-inflammatory">Non-Inflammatory (Comedones)</button>
+            <button type="button" class="filter-btn" data-filter="inflammatory">Superficial Inflammatory</button>
+            <button type="button" class="filter-btn" data-filter="severe">Deep / Severe</button>
+          </div>
+
+          <div class="grid-3" id="acneTypesGrid">
+            <article class="card" id="non-inflammatory" data-category="non-inflammatory">
+              <img src="assets/images/type-whitehead.svg" alt="Closed comedone whitehead skin diagram" style="border-radius:12px;margin-bottom:14px;">
+              <span class="tag pill-sage">Non-Inflammatory</span>
+              <h3 style="margin-top:8px;">1. Whiteheads (Closed Comedones)</h3>
+              <p>Small, flesh-colored or whitish bumps that stay closed beneath the skin surface. Formed when oil and dead skin cells plug the pore opening completely.</p>
+              <p style="font-size:0.84rem;margin-bottom:0;"><strong>Care note:</strong> Avoid squeezing; gentle exfoliating cleansers or retinoids help regulate shedding.</p>
+            </article>
+
+            <article class="card" data-category="non-inflammatory">
+              <img src="assets/images/type-blackhead.svg" alt="Open comedone blackhead skin diagram" style="border-radius:12px;margin-bottom:14px;">
+              <span class="tag pill-sage">Non-Inflammatory</span>
+              <h3 style="margin-top:8px;">2. Blackheads (Open Comedones)</h3>
+              <p>Clogged pores that remain open at the surface. Exposure to air oxidizes melanin and sebum inside the plug, turning it dark—<strong>it is not trapped dirt</strong>.</p>
+              <p style="font-size:0.84rem;margin-bottom:0;"><strong>Care note:</strong> Pore strips only remove surface tips temporarily; salicylic acid works inside the pore.</p>
+            </article>
+
+            <article class="card" id="inflammatory" data-category="inflammatory">
+              <img src="assets/images/type-papule.svg" alt="Inflamed papule skin diagram" style="border-radius:12px;margin-bottom:14px;">
+              <span class="tag" style="background:var(--state-info-bg);color:var(--state-info-text);">Inflammatory</span>
+              <h3 style="margin-top:8px;">3. Papules</h3>
+              <p>Small, firm, pink or red bumps that feel tender to the touch and have no visible white/yellow center. They develop when clogged follicle walls break down and trigger inflammation.</p>
+              <p style="font-size:0.84rem;margin-bottom:0;"><strong>Care note:</strong> Never scrub or pop—there is nothing to squeeze out, and friction worsens swelling.</p>
+            </article>
+
+            <article class="card" data-category="inflammatory">
+              <img src="assets/images/type-pustule.svg" alt="Pustule skin diagram" style="border-radius:12px;margin-bottom:14px;">
+              <span class="tag" style="background:var(--state-info-bg);color:var(--state-info-text);">Inflammatory</span>
+              <h3 style="margin-top:8px;">4. Pustules</h3>
+              <p>Red, inflamed bumps topped with a visible white or yellow center made of immune cells (pus). Resemble larger whiteheads surrounded by a red ring.</p>
+              <p style="font-size:0.84rem;margin-bottom:0;"><strong>Care note:</strong> Hydrocolloid patches can protect healing pustules from accidental picking.</p>
+            </article>
+
+            <article class="card" id="severe-acne" data-category="severe">
+              <img src="assets/images/type-nodule.svg" alt="Deep firm nodule skin diagram" style="border-radius:12px;margin-bottom:14px;">
+              <span class="tag" style="background:var(--state-alert-bg);color:var(--state-alert-text);">Severe • Deep</span>
+              <h3 style="margin-top:8px;">5. Nodules</h3>
+              <p>Large, hard, painful lumps lodged deep within the dermis without a surface head. They persist for weeks and carry a high risk of post-acne scarring.</p>
+              <p style="font-size:0.84rem;margin-bottom:0;"><strong>Care note:</strong> OTC washes rarely reach deep nodules—seek a dermatologist early.</p>
+            </article>
+
+            <article class="card" data-category="severe">
+              <img src="assets/images/type-cyst.svg" alt="Deep cystic acne skin diagram" style="border-radius:12px;margin-bottom:14px;">
+              <span class="tag" style="background:var(--state-alert-bg);color:var(--state-alert-text);">Severe • Deep</span>
+              <h3 style="margin-top:8px;">6. Cystic Acne</h3>
+              <p>Deep, soft, pus-filled sacs beneath the skin surface that are often painful and tender. Cystic lesions represent the most severe form of acne vulgaris (AAD/NHS).</p>
+              <p style="font-size:0.84rem;margin-bottom:0;"><strong>Care note:</strong> Professional medical guidance helps calm deep inflammation and protect skin texture.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Severity Levels Table -->
+        <section class="section-block" id="severity-levels">
+          <h2>Acne Severity Levels (Clinical Overview)</h2>
+          <p>Dermatologists broadly categorize acne into mild, moderate, and severe presentations to guide appropriate care:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Severity Level</th>
+                  <th>Typical Lesions</th>
+                  <th>Scarring Risk</th>
+                  <th>General Guidance (AAD / NHS)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Mild Acne</strong></td>
+                  <td>Mostly blackheads and whiteheads, with occasional small papules or pustules.</td>
+                  <td>Low</td>
+                  <td>Gentle daily cleansing, non-comedogenic skincare, and patience with OTC ingredients over 6–12 weeks.</td>
+                </tr>
+                <tr>
+                  <td><strong>Moderate Acne</strong></td>
+                  <td>More widespread papules and pustules across face, chest, or back alongside comedones.</td>
+                  <td>Moderate</td>
+                  <td>If gentle OTC routines do not improve skin after 8–12 weeks, consider consulting a GP or dermatologist.</td>
+                </tr>
+                <tr>
+                  <td><strong>Severe Acne</strong></td>
+                  <td>Numerous painful nodules, cysts, widespread inflammation, or early signs of scarring.</td>
+                  <td>High</td>
+                  <td>Prompt evaluation by a licensed dermatologist is strongly recommended to prevent permanent scarring.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="skin-types.html" class="btn btn-primary">Next: Skin Types &amp; Marks →</a>
+            <a href="treatments.html#when-to-see" class="btn btn-secondary">When to See a Dermatologist</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="app-footer"></footer>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/interactive.js"></script>
+</body>
+</html>
