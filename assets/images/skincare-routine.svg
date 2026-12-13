@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="26" fill="#F4EFEA"/>
+  <ellipse cx="320" cy="340" rx="250" ry="34" fill="#E6DCD3"/>
+  <ellipse cx="120" cy="250" rx="52" ry="24" transform="rotate(-35 120 250)" fill="#A8C5A2" opacity="0.65"/>
+  <ellipse cx="520" cy="240" rx="55" ry="26" transform="rotate(30 520 240)" fill="#A8C5A2" opacity="0.65"/>
+  <rect x="128" y="140" width="96" height="190" rx="22" fill="#FFFFFF" stroke="#B99BD8" stroke-width="2.5"/>
+  <rect x="156" y="114" width="40" height="26" rx="6" fill="#6D4C9A"/>
+  <path d="M176 114V96H202" stroke="#6D4C9A" stroke-width="8" stroke-linecap="round"/>
+  <rect x="144" y="192" width="64" height="84" rx="12" fill="#EDE4F7"/>
+  <text x="176" y="232" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#53367A">GENTLE</text>
+  <text x="176" y="248" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="#6D4C9A">CLEANSER</text>
+  <rect x="248" y="195" width="70" height="135" rx="16" fill="#B99BD8" opacity="0.85" stroke="#6D4C9A" stroke-width="2"/>
+  <rect x="268" y="158" width="30" height="37" rx="6" fill="#FFFFFF" stroke="#6D4C9A" stroke-width="2"/>
+  <path d="M273 158C273 142 293 142 293 158Z" fill="#6D4C9A"/>
+  <text x="283" y="268" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">ACTIVE</text>
+  <rect x="338" y="245" width="104" height="85" rx="20" fill="#E9F3E7" stroke="#6C9465" stroke-width="2.5"/>
+  <rect x="344" y="224" width="92" height="24" rx="10" fill="#A8C5A2"/>
+  <text x="390" y="294" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#2B5326">BARRIER</text>
+  <text x="390" y="309" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="#2B5326">CREAM</text>
+  <path d="M466 146H534L524 300H476L466 146Z" fill="#FFFFFF" stroke="#6D4C9A" stroke-width="2.5"/>
+  <rect x="480" y="300" width="40" height="30" rx="6" fill="#6D4C9A"/>
+  <circle cx="500" cy="205" r="20" fill="#FFF3C4"/>
+  <text x="500" y="210" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#745308">SPF 30+</text>
+</svg>

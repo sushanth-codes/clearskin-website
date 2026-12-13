@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" rx="26" fill="#EAF3E8"/>
+  <circle cx="320" cy="200" r="140" fill="#FFF8F3" stroke="#B99BD8" stroke-width="3"/>
+  <path d="M292 108C262 142 246 196 258 244C266 280 292 304 316 312C292 282 284 242 292 198C300 156 314 130 292 108Z" fill="#A8C5A2"/>
+  <path d="M282 138C264 178 264 226 288 274" stroke="#5E8557" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M312 102C344 118 364 150 360 180C358 194 372 208 378 216C380 222 372 230 364 232C366 240 360 248 352 252C358 260 354 270 344 276C330 284 328 300 330 316" stroke="#6D4C9A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="368" text-anchor="middle" font-family="Poppins, sans-serif" font-size="15" font-weight="600" fill="#53367A">ClearSkin • Science-Backed Skin Health Education</text>
+</svg>

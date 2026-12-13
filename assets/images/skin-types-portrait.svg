@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" fill="none">
+  <rect width="720" height="400" rx="26" fill="#FFF8F3"/>
+  <g transform="translate(24, 34)">
+    <rect width="154" height="332" rx="20" fill="#FFFFFF" stroke="#E7DDF1" stroke-width="2"/>
+    <circle cx="77" cy="115" r="52" fill="#F7D7C4"/>
+    <path d="M52 84H102L92 104H84V146H70V104H62L52 84Z" fill="#FFF6C9" opacity="0.72"/>
+    <circle cx="62" cy="110" r="3" fill="#2E2E3A"/><circle cx="92" cy="110" r="3" fill="#2E2E3A"/>
+    <path d="M68 134C73 139 81 139 86 134" stroke="#B66E65" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="27" y="196" width="100" height="26" rx="13" fill="#FFF3C4"/>
+    <text x="77" y="213" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#745308">Oily Skin</text>
+    <text x="77" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">Visible shine &amp;</text>
+    <text x="77" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">enlarged pores</text>
+  </g>
+  <g transform="translate(196, 34)">
+    <rect width="154" height="332" rx="20" fill="#FFFFFF" stroke="#E7DDF1" stroke-width="2"/>
+    <circle cx="77" cy="115" r="52" fill="#F3D0BC"/>
+    <path d="M46 116L58 122M98 118L110 124M68 148L84 148" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="62" cy="110" r="3" fill="#2E2E3A"/><circle cx="92" cy="110" r="3" fill="#2E2E3A"/>
+    <path d="M68 134C73 138 81 138 86 134" stroke="#B66E65" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="27" y="196" width="100" height="26" rx="13" fill="#E3F2FD"/>
+    <text x="77" y="213" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#1D4E78">Dry Skin</text>
+    <text x="77" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">Feels tight, flaky</text>
+    <text x="77" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">or rough texture</text>
+  </g>
+  <g transform="translate(368, 34)">
+    <rect width="154" height="332" rx="20" fill="#FFFFFF" stroke="#E7DDF1" stroke-width="2"/>
+    <circle cx="77" cy="115" r="52" fill="#E9BEAA"/>
+    <path d="M55 86H99L90 102H82V132H72V102H64L55 86Z" fill="#FFF3C4" opacity="0.6"/>
+    <ellipse cx="47" cy="124" rx="10" ry="7" fill="#E3F2FD" opacity="0.7"/>
+    <ellipse cx="107" cy="124" rx="10" ry="7" fill="#E3F2FD" opacity="0.7"/>
+    <circle cx="62" cy="110" r="3" fill="#2E2E3A"/><circle cx="92" cy="110" r="3" fill="#2E2E3A"/>
+    <path d="M68 134C73 139 81 139 86 134" stroke="#9C5D55" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="17" y="196" width="120" height="26" rx="13" fill="#EDE4F7"/>
+    <text x="77" y="213" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#53367A">Combination</text>
+    <text x="77" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">Oily T-zone with</text>
+    <text x="77" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">normal/dry cheeks</text>
+  </g>
+  <g transform="translate(540, 34)">
+    <rect width="154" height="332" rx="20" fill="#FFFFFF" stroke="#E7DDF1" stroke-width="2"/>
+    <circle cx="77" cy="115" r="52" fill="#F8DDD0"/>
+    <ellipse cx="48" cy="124" rx="13" ry="8" fill="#F29B9B" opacity="0.55"/>
+    <ellipse cx="106" cy="124" rx="13" ry="8" fill="#F29B9B" opacity="0.55"/>
+    <circle cx="62" cy="110" r="3" fill="#2E2E3A"/><circle cx="92" cy="110" r="3" fill="#2E2E3A"/>
+    <path d="M68 134C73 138 81 138 86 134" stroke="#B66E65" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="22" y="196" width="110" height="26" rx="13" fill="#FFE4E6"/>
+    <text x="77" y="213" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#8F2430">Sensitive</text>
+    <text x="77" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">Easily stings or</text>
+    <text x="77" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5C5C6E">flushes with actives</text>
+  </g>
+</svg>

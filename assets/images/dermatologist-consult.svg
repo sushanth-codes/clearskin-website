@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" rx="26" fill="#F3EBF9"/>
+  <rect x="36" y="36" width="568" height="328" rx="22" fill="#FFFFFF" stroke="#E7DDF1" stroke-width="2"/>
+  <rect x="500" y="255" width="48" height="52" rx="10" fill="#B99BD8"/>
+  <ellipse cx="512" cy="228" rx="20" ry="34" transform="rotate(-18 512 228)" fill="#A8C5A2"/>
+  <ellipse cx="536" cy="228" rx="20" ry="34" transform="rotate(18 536 228)" fill="#7CA374"/>
+  <circle cx="215" cy="145" r="38" fill="#F5CBB6"/>
+  <path d="M178 138C178 110 202 96 222 100C244 104 256 122 254 148C236 130 202 128 178 138Z" fill="#4A316E"/>
+  <path d="M150 320C155 240 175 205 215 205C255 205 275 240 280 320H150Z" fill="#F8F9FB" stroke="#6D4C9A" stroke-width="2.5"/>
+  <rect x="228" y="238" width="22" height="22" rx="6" fill="#EDE4F7"/>
+  <path d="M239 243V255M233 249H245" stroke="#6D4C9A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="405" cy="155" r="36" fill="#E8B9A4"/>
+  <path d="M368 152C368 118 395 106 420 112C438 116 444 138 442 162C424 142 390 140 368 152Z" fill="#2E2E3A"/>
+  <path d="M342 320C348 246 368 214 405 214C442 214 462 246 468 320H342Z" fill="#A8C5A2"/>
+  <rect x="255" y="68" width="138" height="48" rx="16" fill="#DFF5E7" stroke="#A8C5A2" stroke-width="2"/>
+  <text x="324" y="97" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#1F5E3B">Evidence Care Plan</text>
+</svg>

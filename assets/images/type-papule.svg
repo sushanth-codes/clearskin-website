@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 165" fill="none">
+  <rect width="240" height="165" rx="18" fill="#FFF8F3"/>
+  <rect x="18" y="85" width="204" height="62" rx="10" fill="#FBE6D8"/>
+  <path d="M30 85H95C105 85 112 72 120 72C128 72 135 85 145 85H210V110H30V85Z" fill="#F2A8A2"/>
+  
+  <circle cx="120" cy="92" r="28" fill="#D44759" opacity="0.18"/>
+  <path d="M108 85C108 112 110 132 120 134C130 132 132 112 132 85" fill="#FFF0E8" stroke="#D9A389" stroke-width="1.5"/>
+  <circle cx="120" cy="90" r="13" fill="#D9535F" opacity="0.85"/>
+  <text x="120" y="34" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#6D4C9A">Inflamed Papule</text>
+</svg>

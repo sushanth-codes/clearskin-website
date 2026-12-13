@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="26" fill="#FFF8F3"/>
+  <rect x="24" y="24" width="592" height="372" rx="20" fill="#FFFFFF" stroke="#E7DDF1" stroke-width="2"/>
+  <text x="320" y="62" text-anchor="middle" font-family="Poppins, sans-serif" font-size="18" font-weight="700" fill="#2E2E3A">Acne Lesion Depth &amp; Inflammation Spectrum</text>
+  <rect x="52" y="160" width="536" height="42" rx="8" fill="#F7D5C0"/>
+  <rect x="52" y="202" width="536" height="118" rx="8" fill="#FBE6D8"/>
+  <text x="64" y="186" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#7D4E38">Epidermis (Surface)</text>
+  <text x="64" y="232" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#7D4E38">Dermis (Deep Layer)</text>
+  <g transform="translate(110, 145)"><circle cx="0" cy="22" r="14" fill="#FFF3D4" stroke="#B99BD8" stroke-width="2"/><text x="0" y="-22" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#2E2E3A">Whitehead</text></g>
+  <g transform="translate(195, 145)"><circle cx="0" cy="22" r="14" fill="#4A3E3B" stroke="#B99BD8" stroke-width="2"/><text x="0" y="-22" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#2E2E3A">Blackhead</text></g>
+  <g transform="translate(280, 150)"><circle cx="0" cy="24" r="16" fill="#E26D6D" opacity="0.85"/><text x="0" y="-27" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#2E2E3A">Papule</text></g>
+  <g transform="translate(365, 150)"><circle cx="0" cy="24" r="18" fill="#E26D6D" opacity="0.85"/><circle cx="0" cy="20" r="9" fill="#FFF8DC"/><text x="0" y="-27" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#2E2E3A">Pustule</text></g>
+  <g transform="translate(450, 218)"><ellipse cx="0" cy="18" rx="22" ry="18" fill="#C94C58" opacity="0.85"/><text x="0" y="-95" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#2E2E3A">Nodule</text></g>
+  <g transform="translate(535, 224)"><ellipse cx="0" cy="24" rx="26" ry="22" fill="#B53848" opacity="0.35"/><ellipse cx="0" cy="24" rx="18" ry="14" fill="#FBE8B6" stroke="#B53848" stroke-width="2.5"/><text x="0" y="-101" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#2E2E3A">Cyst</text></g>
+  <rect x="52" y="340" width="230" height="32" rx="16" fill="#DFF5E7"/>
+  <text x="167" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#1F5E3B">Non-Inflammatory (Surface)</text>
+  <rect x="300" y="340" width="288" height="32" rx="16" fill="#FFE4E6"/>
+  <text x="444" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#8F2430">Inflammatory (Shallow to Deep Dermis)</text>
+</svg>
